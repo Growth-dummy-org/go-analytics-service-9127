@@ -1,0 +1,4 @@
+/bin/
+*.exe
+analytics
+.DS_Store
